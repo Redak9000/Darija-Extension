@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light dark;
+  font-family: Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+}
+
+details {
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 110px;
+  resize: vertical;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+select {
+  width: 100%;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.ghost {
+  border: 1px solid #9ca3af;
+  background: transparent;
+}
+
+.status {
+  font-size: 12px;
+  margin: 2px 0 0;
+  min-height: 16px;
+}

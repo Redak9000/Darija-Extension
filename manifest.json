@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Darija Side Translator",
+  "description": "Translate selected English text to Moroccan Arabic Dialect (Darija) in a Chrome side panel.",
+  "version": "1.0.0",
+  "permissions": [
+    "sidePanel",
+    "contextMenus",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://api.openai.com/*",
+    "https://openrouter.ai/*",
+    "https://libretranslate.de/*",
+    "https://translate.argosopentech.com/*",
+    "https://api.mymemory.translated.net/*"
+  ],
+  "background": {
+    "service_worker": "background/service_worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open Darija Translator"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

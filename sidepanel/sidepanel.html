@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darija Translator</title>
+    <link rel="stylesheet" href="./sidepanel.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="brand">
+        <img src="../assets/logo-bw.svg" alt="Darija Side Translator logo" class="logo" />
+        <h1>English → Multi-Language</h1>
+      </div>
+      <p class="subtitle">Selected webpage text appears here automatically.</p>
+
+      <label for="targetLanguage">Target Language</label>
+      <select id="targetLanguage">
+        <option value="english">English</option>
+        <option value="darija">Moroccan Darija</option>
+        <option value="arabic">Arabic (Modern Standard)</option>
+        <option value="french">French</option>
+        <option value="spanish">Spanish</option>
+      </select>
+
+      <details>
+        <summary>AI Darija settings</summary>
+        <label for="providerName">Provider</label>
+        <select id="providerName">
+          <option value="openrouter">OpenRouter (Darija LLM)</option>
+          <option value="openai">OpenAI</option>
+          <option value="fallback">Fallback only (no API key)</option>
+        </select>
+
+        <label for="apiKey">Provider API key</label>
+        <input id="apiKey" type="password" placeholder="sk-..." />
+
+        <label for="modelName">Model</label>
+        <input id="modelName" type="text" value="openrouter/auto" />
+
+        <div class="actions">
+          <button id="saveSettingsBtn" type="button">Save settings</button>
+        </div>
+      </details>
+
+      <label for="sourceText">Selected English text</label>
+      <textarea
+        id="sourceText"
+        placeholder="Select text on any webpage, or paste manually..."
+      ></textarea>
+
+      <div class="actions">
+        <button id="translateBtn" type="button">Translate</button>
+        <button id="clearBtn" type="button" class="ghost">Clear</button>
+      </div>
+
+      <label for="resultText">Translation</label>
+      <textarea
+        id="resultText"
+        readonly
+        placeholder="Translation will appear here..."
+      ></textarea>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script src="./sidepanel.js" type="module"></script>
+  </body>
+</html>
